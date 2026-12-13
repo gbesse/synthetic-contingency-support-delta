@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer les couples observés en gardant les catégories absentes explicites', 'en': 'Compare observed pairs with explicit absent categories', 'es': 'Comparar pares observados con categorías ausentes explícitas'}

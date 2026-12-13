@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-contingency-support-delta"
+version = "0.1.0a1"
+description = "FR: Comparer les couples observés en gardant les catégories absentes explicites | EN: Compare observed pairs with explicit absent categories | ES: Comparar pares observados con categorías ausentes explícitas"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+synthetic-contingency-support-delta = "synthetic_contingency_support_delta.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["synthetic_contingency_support_delta*"]
